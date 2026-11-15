@@ -142,7 +142,7 @@ carregam vieses e desigualdades
 4.5 dentro das ilusoes da IA, o que mostra a universalidade?
 A IA funciona igual para todos. O que a desnaturalização revela: desempenho e acesso são desiguais
 
-4.6 como um vies algoritmico se forma? modelos sao treinados
+4.6 como um vies algoritmico se forma? como os modelos sao treinados?
 dados historicos, treinamento, modelo, decisao, impacto
 
 4.7 quais os problemas que podemos ter com dados historicos?
@@ -159,20 +159,20 @@ tokens e embeddings o que a maquina relamente vê
 
 5.0.1 como funciona um token, ele é convertido em que? como funciona as palavras
 em contextos parecidos?
-cada fragmento é convertido num conjunto de números que marca a posição dele num 
-mapa enorme de sentidos. Palavras que aparecem em contextos parecidos ficam 
+cada fragmento é convertido num conjunto de números que marca a posição dele
+num mapa enorme de sentidos. Palavras que aparecem em contextos parecidos ficam 
 perto umas das outras nesse mapa. É assim que o modelo relaciona médico e 
 hospital sem que ninguém tenha ensinado medicina a ele.
 
-5.1 qual o conceito de token em ai?
+5.1 qual o conceito de token em IA?
 São pedaços de palavras ou palavras inteiras, Um token nao é uma palavra, ele 
 pode ser uma silaba, um sufixo ou uma pontuação, ou até uma pedaço de uma 
 palavra (metade). Esses pedaços se chamam tokens, e são a única coisa que a 
 máquina lê. Não existe frase inteira lá dentro. Existe uma sequência de 
 fragmentos, e cada fragmento é convertido num conjunto de números que marca a 
 posição dele num mapa enorme de sentidos. Palavras que aparecem em contextos 
-parecidos ficam perto umas das outras nesse mapa. É assim que o modelo relaciona 
-médico e hospital sem que ninguém tenha ensinado medicina a ele.
+parecidos ficam perto umas das outras nesse mapa. É assim que o modelo 
+relaciona médico e hospital sem que ninguém tenha ensinado medicina a ele.
 um tokenizador é treinado principalmente em ingles. A mesma frase em portugues 
 ex: ana - token 1
 sebastiao - seb(token1) ast(token2) iao(token3)
@@ -239,7 +239,7 @@ sim
 5.10 depois da tokenizacao o que acontece?
 cada token vira um vetor numerico em um espaco de alta dimensao
 
-5.11 Limite de contexto é limite de tokens?
+5.11 Limite de contexto é o limite de tokens?
 sim. Cada interação tem um teto. Quando o contexto estoura, parte da informação 
 precisa ser esquecida.
 
@@ -328,7 +328,7 @@ o modelo preve uma continuacao provavel do texto. Isso nao confirma, por si so,
 que a afirmacao corresponde a realidade
 
 7.3 por que a alucinacao é estrutural?
-llms aprendem padroes de liguagem. Eles nao funcionam como banco de dados de
+llms aprendem padroes de linguagem. Eles nao funcionam como banco de dados de
 fatos verificados.
 
 7.4 quais sao as cinco formas de erro?
