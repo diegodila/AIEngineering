@@ -28,3 +28,19 @@ fg_cadeira = fs.get_or_create_feature_group(
     event_time="timestamp", #DEFINE A ORDEM TEMPORAL
     online_enabled=True
 )
+
+1.4 em uma feature group, as features compartilham a mesma chave primaria?
+sim
+
+1.5 em uma feature group, as features compartilham a mesma frequencia de 
+atualizacao?
+
+1.6 imagine que eu tenha uma tabelao que nela eu tenha a entidade de pessoa, 
+como dividir em feature groups esse tabelao?
+o ideal é dividir de forma temática, (entidade/variaveis(features) relacionados
+ao tema) e a frequencia de atualizacao
+
+1.7 porque dividir em feature groups?
+reutilizacao, consistencia de garantir que as variaveis daquela entidade usada
+para treinar o modelo sejam processadas exatamente da mesma forma no momento de
+gazer a previsao em tempo real
