@@ -49,3 +49,18 @@ A Plataforma Amazônia é o principal portal para agilizar seus processos de dep
 4 databricks
 4.01 o que é ddl?
 data definition language
+
+
+o que é wheel?
+
+nexus ser um repositorio de biblioteca
+
+no github o repositorio pode vir uma configuracao para todas 
+as branchs criadas uma ruleset. por exemplo posso exigir que 
+um commit tenha uma assinatura, que um push tenha alguma regra
+
+qual a diff entre testes unitarios e testes de qualidade de dados?
+
+o que é ssh?
+secure shell ou terminal seguro é um protocolo de rede que permite conectar e 
+controlar computadores à distância de forma totalmente segura e criptografada
